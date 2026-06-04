@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="6dp"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp">
+
+    <!-- Mood and Time Row -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/tv_time"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tv_emoji"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:textSize="18sp"
+            android:includeFontPadding="false"
+            tools:text="😊" />
+
+        <TextView
+            android:id="@+id/tv_mood_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:textSize="14sp"
+            android:includeFontPadding="false"
+            tools:text="Great" />
+
+        <ImageButton
+            android:id="@+id/btn_toggle_note"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:scaleX="0.8"
+            android:scaleY="0.8"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/mood_note"
+            android:src="@android:drawable/arrow_down_float"
+            android:elevation="0dp"
+            android:stateListAnimator="@null" />
+    </LinearLayout>
+
+    <!-- Time -->
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="@android:color/darker_gray"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="2:30 PM" />
+
+    <!-- Note that appears below -->
+    <TextView
+        android:id="@+id/tv_note"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:paddingStart="30dp"
+        android:paddingEnd="8dp"
+        android:textSize="13sp"
+        android:lineSpacingExtra="2dp"
+        android:textColor="@android:color/darker_gray"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_time"
+        tools:text="Felt productive and energized." />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

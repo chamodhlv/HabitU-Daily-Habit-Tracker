@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">HabitU</string>
+    
+    <!-- Navigation -->
+    <string name="habits">Habits</string>
+    <string name="mood">Mood</string>
+    <string name="calendar">Calendar</string>
+    <string name="settings">Settings</string>
+    
+    <!-- Habits -->
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="habit_description">Description</string>
+    <string name="habit_category">Category</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="completed">Completed</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="mark_incomplete">Mark Incomplete</string>
+    <string name="no_habits">No habits yet. Add your first habit!</string>
+    
+    <!-- Reminders -->
+    <string name="set_reminder">Set Reminder</string>
+    <string name="reminder_time">Reminder Time</string>
+    <string name="reminder_days">Reminder Days</string>
+    <string name="enable_reminder">Enable Reminder</string>
+    
+    <!-- Days of week -->
+    <string name="sunday">Sunday</string>
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    
+    <!-- Mood -->
+    <string name="add_mood">Add Mood Entry</string>
+    <string name="how_are_you_feeling">How are you feeling?</string>
+    <string name="mood_note">Add a note (optional)</string>
+    <string name="mood_saved">Mood entry saved!</string>
+    <string name="no_moods">No mood entry yet, Journal your mood today.</string>
+    <string name="share_mood">Share Mood Summary</string>
+    <string name="no_note_added">No note added</string>
+    
+    <!-- Calendar -->
+    <string name="today">Today</string>
+    <string name="habits_completed">habits completed</string>
+    <string name="mood_entries">mood entries</string>
+    
+    <!-- Settings -->
+    <string name="notifications">Notifications</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="daily_reminder">Daily Reminder</string>
+    <string name="week_starts_on">Week starts on</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    
+    <!-- Widget -->
+    <string name="widget_name">Habit Progress</string>
+    <string name="widget_description">Shows your daily habit completion progress</string>
+    <string name="overall_progress">Overall Progress</string>
+    <string name="today_progress">Today\'s Progress</string>
+    
+    <!-- Notifications -->
+    <string name="habit_reminder_title">Habit Reminder</string>
+    <string name="habit_reminder_text">Don\'t forget to complete your habits today!</string>
+    <string name="notification_channel_name">Habit Reminders</string>
+    <string name="notification_channel_description">Notifications for habit reminders</string>
+    
+    <!-- Categories -->
+    <string name="health">Health</string>
+    <string name="fitness">Fitness</string>
+    <string name="productivity">Productivity</string>
+    <string name="mindfulness">Mindfulness</string>
+    <string name="social">Social</string>
+    <string name="learning">Learning</string>
+    <string name="general">General</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="confirm_delete">Are you sure you want to delete this item?</string>
+    <string name="error_occurred">An error occurred. Please try again.</string>
+
+    <!-- Week navigation labels -->
+    <string name="this_week">This week: %1$s - %2$s</string>
+    <string name="last_week">Last week: %1$s - %2$s</string>
+    <string name="week_range">Week: %1$s - %2$s</string>
+</resources>

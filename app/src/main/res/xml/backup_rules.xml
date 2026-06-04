@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include shared preferences for app settings and data -->
+    <include domain="sharedpref" path="habitu_prefs.xml"/>
+    
+    <!-- Exclude any temporary files -->
+    <exclude domain="file" path="temp/"/>
+</full-backup-content>

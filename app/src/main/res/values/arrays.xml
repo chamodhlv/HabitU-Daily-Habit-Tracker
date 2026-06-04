@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>@string/general</item>
+        <item>@string/health</item>
+        <item>@string/fitness</item>
+        <item>@string/productivity</item>
+        <item>@string/mindfulness</item>
+        <item>@string/social</item>
+        <item>@string/learning</item>
+    </string-array>
+    
+    <string-array name="week_start_options">
+        <item>@string/sunday</item>
+        <item>@string/monday</item>
+    </string-array>
+</resources>

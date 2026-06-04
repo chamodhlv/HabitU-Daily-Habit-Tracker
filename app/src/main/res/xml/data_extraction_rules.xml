@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Include shared preferences for cloud backup -->
+        <include domain="sharedpref" path="habitu_prefs.xml"/>
+    </cloud-backup>
+    
+    <device-transfer>
+        <!-- Include shared preferences for device transfer -->
+        <include domain="sharedpref" path="habitu_prefs.xml"/>
+    </device-transfer>
+</data-extraction-rules>
