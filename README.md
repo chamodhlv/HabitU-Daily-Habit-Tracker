@@ -127,8 +127,3 @@ The app automatically adapts to different screen sizes:
 - **Landscape**: Adjusted layouts for horizontal orientation
 - **Dark Mode**: Full support with appropriate color schemes
 
-## Contributing
-This is a complete, production-ready habit tracking application. The codebase follows Android development best practices and is well-documented for easy maintenance and extension.
-
-## License
-This project is created as a demonstration of Android development skills and comprehensive app architecture.
